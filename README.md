@@ -13,7 +13,7 @@ CTO and Cloud Solution Architect at [Extra-Net](https://www.extranetsrl.it), in 
   - **GitHub**: [Spec Kit](https://github.com/github/spec-kit/pulls?q=is%3Apr+author%3ALaurianti+is%3Amerged).
   - **Amazon (AWS)**: [Amazon Bedrock for Microsoft.Extensions.AI](https://github.com/aws/aws-dotnet-ai/pulls?q=is%3Apr+author%3ALaurianti+is%3Amerged), [Strands Agents](https://github.com/strands-agents/harness-sdk/pulls?q=is%3Apr+author%3ALaurianti+is%3Amerged).
   - **OpenAI**: [OpenAI .NET API library](https://github.com/openai/openai-dotnet/pulls?q=is%3Apr+author%3ALaurianti+is%3Amerged).
-  - **Elastic**: [esql-dotnet](https://github.com/elastic/esql-dotnet/pulls?q=is%3Apr+author%3ALaurianti+is%3Amerged).
+  - **Elastic**: [esql-dotnet](https://github.com/elastic/esql-dotnet/pulls?q=is%3Apr+author%3ALaurianti+is%3Amerged), [Elasticsearch](https://github.com/elastic/elasticsearch/pulls?q=is%3Apr+author%3ALaurianti+is%3Amerged).
   - **Redis**: [server](https://github.com/redis/redis/pulls?q=is%3Apr+author%3ALaurianti+is%3Amerged), [docs](https://github.com/redis/docs/pulls?q=is%3Apr+author%3ALaurianti+is%3Amerged), [StackExchange.Redis](https://github.com/StackExchange/StackExchange.Redis/pulls?q=is%3Apr+author%3ALaurianti+is%3Amerged).
   - **MongoDB**: [C# Driver](https://github.com/mongodb/mongo-csharp-driver/pulls?q=is%3Apr+author%3ALaurianti+is%3Amerged).
   - **Milvus**: [C# SDK](https://github.com/milvus-io/milvus-sdk-csharp/pulls?q=is%3Apr+author%3ALaurianti+is%3Amerged).
